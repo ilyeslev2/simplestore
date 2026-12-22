@@ -33,12 +33,18 @@ ALLOWED_HOSTS = os.getenv("DJANGO_ALLOWED_HOSTS","").split(",")
 # Application definition
 
 INSTALLED_APPS = [
+    # Django built-in applications
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    # SimpleStore applications
+    'accounts',
+    'catalog',
+    'orders',
 ]
 
 MIDDLEWARE = [
