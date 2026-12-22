@@ -1,0 +1,128 @@
+/* ========================================
+   SimpleStore - Main Stylesheet
+======================================== */
+
+
+/* General reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Base elements */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+    line-height: 1.6;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* Main container */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Header */
+
+.site-header {
+    background-color: #222831;
+    color: #ffffff;
+    padding: 18px 0;
+}
+
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+
+/* Navigation */
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+.main-navigation a,
+.nav-placeholder {
+    color: #eeeeee;
+    font-size: 15px;
+}
+
+
+.main-navigation a:hover {
+    color: #00adb5;
+}
+
+
+/* Main content */
+
+.main-content {
+    flex: 1;
+    padding: 40px 0;
+}
+
+
+/* Footer */
+
+.site-footer {
+    background-color: #222831;
+    color: #eeeeee;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .main-content {
+        padding: 25px 0;
+    }
+
+}
